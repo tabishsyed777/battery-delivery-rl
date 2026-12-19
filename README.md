@@ -36,3 +36,50 @@ Observed on Python 3.12: random mean return -27.47 and success rate 9%; trained 
 ## Limitations and next steps
 
 This is a deterministic toy route, so evaluation repeats the same scenario; the result is not evidence of real-world generalization. The project does not use a neural network, and the action/state spaces are small. Useful extensions include Gymnasium compatibility, multiple training seeds, broader scenario distributions and stronger benchmark policies.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["battery-delivery-rl"]
+    root --> n0["tests/ (2 files): Automated tests"]
+    root --> n1[".github/ (1 files): GitHub Actions workflows"]
+    root --> n2["Dockerfile: Container image definition"]
+    root --> n3["env.py: Python source module"]
+    root --> n4["TEST_REPORT.md: Documentation"]
+    root --> n5["train.py: Python source module"]
+    root --> ci[".github Workflows (CI)"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `battery-delivery-rl` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 9 |
+| **Primary Languages** | Python (4) |
+| **Tests** | Included |
+| **CI / Workflows** | GitHub Actions |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.github/` | Directory | 1 | GitHub Actions workflows and templates |
+| `tests/` | Directory | 2 | Automated test suite |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `Dockerfile` | File | 1 | Container image definition |
+| `env.py` | File | 1 | Python source module |
+| `README.md` | File | 1 | Project documentation |
+| `TEST_REPORT.md` | File | 1 | Documentation |
+| `train.py` | File | 1 | Python source module |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Run tests** | `pytest` or `python3 -m unittest discover -s tests` |
